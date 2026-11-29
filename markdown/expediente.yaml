@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------
+# Expediente do manual: capa, ficha técnica e contato.
+#
+# Estas informações são usadas tanto na página HTML quanto nos PDFs.
+# Atualize aqui os nomes da CCP, direção etc. — não é preciso mexer
+# nos templates. O ano da capa é preenchido automaticamente pelo
+# Makefile (ano corrente).
+# ---------------------------------------------------------------------
+
+title: Manual para Estudantes
+universidade: Universidade de São Paulo
+programa: Programa de Pós-Graduação em Ecologia
+instituto: Instituto de Biociências da Universidade de São Paulo
+cabecalho: Manual PG-Ecologia USP
+lang: pt-BR
+description: >-
+  Manual de orientação a estudantes do Programa de Pós-Graduação
+  em Ecologia da Universidade de São Paulo (PPGE-USP).
+
+ficha:
+  direcao:
+    cargo: Diretora do Instituto
+    nome: Debora Rejane Fior
+
+  ccp:
+    titulo: Comissão Coordenadora de Programa (CCP)
+    membros:
+      - titular: Glauco Machado (Coordenador)
+        suplente: Rodrigo Cogni
+      - titular: Paulo Inácio de Knegt López de Prado (Vice-Coordenador)
+        suplente: Alexandre Adalardo de Oliveira
+      - titular: Francisco Veroes Denes
+        suplente: Mathias Ahii Chia
+      - titular: Renata Pardini
+        suplente: Helena Alves Nery Pinto
+      - titular: Tiago Bosisio Quental
+        suplente: Ana Paula Aprígio Assis
+      - titular: Letícia Satori Valota (representante discente)
+        suplente: Julio Cesar Maiolo dos Santos Filho
+
+  secretaria:
+    cargo: Secretária de Pós-Graduação
+    nome: Vera Lucia Barboza Lima
+
+contato:
+  endereco:
+    - Programa de Pós-Graduação em Ecologia
+    - Instituto de Biociências, Universidade de São Paulo
+    - Rua do Matão, Trav. 14, nº 321, Cidade Universitária
+    - CEP 05508-090, São Paulo - SP - Brasil
+  site: http://www.posecologia.ib.usp.br
+  email: pos-ecologia@ib.usp.br
+  telefone: +55 11 3091-8096

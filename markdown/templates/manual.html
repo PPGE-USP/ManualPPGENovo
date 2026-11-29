@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="$lang$">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title$ $ano$ · $programa$ · USP</title>
+  <meta name="description" content="$description$">
+  <meta property="og:title" content="$title$ $ano$ — $programa$">
+  <meta property="og:description" content="$description$">
+  <meta name="theme-color" content="#1f4d3a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="manual.css">
+  <script>
+    // aplica o tema salvo antes de desenhar a página (evita "piscar")
+    try { var t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.tema = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="progresso" aria-hidden="true"></div>
+
+  <div class="topo-barra">
+      <button class="botao-sumario" aria-controls="sumario" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <span>Sumário</span>
+      </button>
+      <span class="topo-marca">PPGE · USP</span>
+      <button class="botao-tema" aria-label="Alternar tema claro/escuro" title="Alternar tema claro/escuro">
+        <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+
+  <header class="topo">
+    <div class="capa">
+      <p class="capa-instituicao">$universidade$ <span aria-hidden="true">·</span> $programa$</p>
+      <h1 class="capa-titulo">$title$ <span class="capa-ano">$ano$</span></h1>
+      <p class="capa-resumo">Orientações para quem está chegando ao PPGE-USP: etapas do curso, bolsas, oportunidades, boas práticas e dicas de quem já passou por aqui.</p>
+      <div class="capa-acoes">
+        <a class="botao botao-principal" href="manual.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+          Baixar PDF
+        </a>
+        <a class="botao" href="manual_livreto.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg>
+          Livreto para imprimir
+        </a>
+      </div>
+      <p class="capa-data">Atualizado em $atualizado$</p>
+    </div>
+  </header>
+
+  <div class="pagina">
+    <nav id="sumario" class="sumario" aria-label="Sumário">
+      <div class="sumario-cabecalho">
+        <span>Sumário</span>
+        <button class="fechar-sumario" aria-label="Fechar sumário">×</button>
+      </div>
+$if(toc)$
+      <div id="TOC">
+      $table-of-contents$
+      </div>
+$endif$
+      <ul class="sumario-extra">
+        <li><a href="#expediente">Expediente</a></li>
+      </ul>
+    </nav>
+    <div class="veu" hidden></div>
+
+    <main id="conteudo" class="conteudo">
+$body$
+
+      <section id="expediente" class="level1 expediente">
+        <h1>Expediente</h1>
+        <div class="ficha">
+          <p class="ficha-instituicao">$programa$<br>$instituto$</p>
+$if(ficha.direcao)$
+          <div class="ficha-bloco">
+            <h3>$ficha.direcao.cargo$</h3>
+            <p>$ficha.direcao.nome$</p>
+          </div>
+$endif$
+          <div class="ficha-bloco">
+            <h3>$ficha.ccp.titulo$</h3>
+            <ul class="ccp">
+$for(ficha.ccp.membros)$
+              <li><span class="titular">$ficha.ccp.membros.titular$</span>$if(ficha.ccp.membros.suplente)$<span class="suplente">suplente: $ficha.ccp.membros.suplente$</span>$endif$</li>
+$endfor$
+            </ul>
+          </div>
+          <div class="ficha-bloco">
+            <h3>$ficha.secretaria.cargo$</h3>
+            <p>$ficha.secretaria.nome$</p>
+          </div>
+        </div>
+
+        <h2 id="contato">Contato</h2>
+        <address class="contato">
+$for(contato.endereco)$
+          $contato.endereco$<br>
+$endfor$
+          <a href="$contato.site$">$contato.site$</a><br>
+          <a href="mailto:$contato.email$">$contato.email$</a><br>
+          Telefone: <a href="tel:$contato.telefone$">$contato.telefone$</a>
+        </address>
+      </section>
+    </main>
+  </div>
+
+  <footer class="rodape">
+    <p>$programa$ · Instituto de Biociências · Universidade de São Paulo</p>
+    <p><a href="https://github.com/PPGE-USP/ManualPPGE">Sugira correções no GitHub</a></p>
+  </footer>
+
+  <a href="#" class="voltar-topo" aria-label="Voltar ao topo">↑</a>
+  <script src="manual.js" defer></script>
+</body>
+</html>

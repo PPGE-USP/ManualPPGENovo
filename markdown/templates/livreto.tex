@@ -1,0 +1,8 @@
+%% Livreto para impressão: monta o manual.pdf em folhas A4 paisagem,
+%% duas páginas por face, na ordem certa para dobrar e grampear.
+%% O Makefile compila este arquivo dentro da pasta build/.
+\documentclass[a4paper]{scrartcl}
+\usepackage{pdfpages}
+\begin{document}
+\includepdf[pages=-, booklet, turn=false, landscape]{manual.pdf}
+\end{document}

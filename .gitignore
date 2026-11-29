@@ -1,0 +1,11 @@
+oldies/
+*.tmp
+*.log
+*.aux
+*.nlo
+*.out
+*.toc
+~*
+*~
+.Rproj.user
+markdown/build/
