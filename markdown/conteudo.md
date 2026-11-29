@@ -149,8 +149,7 @@ instruções no Sistema Janus).
 Nossa filosofia é proporcionar aos estudantes liberdade para buscar as
 disciplinas que julgar importantes para sua formação. Por isso, nosso
 Programa não tem disciplinas obrigatórias, mas **há disciplinas
-consideradas básicas para a formação de ecólogos(as) que são oferecidas
-todos os anos**:
+consideradas básicas para a formação de ecólogos(as) que são oferecidas anualmente ou bianualmente**:
 
 BIE5702
 :   Seminários em Pesquisa Ecológica, semi-condensada, seis semanas no
@@ -168,9 +167,8 @@ BIE5782
 :   Uso da Linguagem R para Análise de Dados em Ecologia[^5],
     condensada, três semanas no primeiro ou segundo semestre.
 
-BIE5786
-:   Ecologia de Populações[^6], condensada, quatro semanas no primeiro
-    semestre. (oferecida bianualmente)
+BIE5781
+:   Introdução à modelagem estatística na pesquisa em biologia[^6] (oferecida nos anos pares)
 
 [^3]: <http://labtrop.ib.usp.br/doku.php?id=cursos:planeco/>
 
@@ -178,7 +176,7 @@ BIE5786
 
 [^5]: <http://ecor.ib.usp.br/doku.php>
 
-[^6]: <http://ecologia.ib.usp.br/bie5786>
+[^6]: <https://bie5781.github.io/2026/>
 
 A disciplina **Preparação Pedagógica em Biologia (BIP5700) também é
 oferecida anualmente** e é **recomendável para alunos de doutorado
@@ -879,65 +877,59 @@ temática:
     regular de nosso programa e somos gratos a ele pela permissão de uso
     de seu material.
 
-Não trate sua pós-graduação como um trabalho de horário fixo de 40 horas
-semanais, pois a pesquisa é um trabalho por demanda, não por jornada.
-Todo pesquisador e pesquisadora têm liberdade para gerir seu horário,
-pois há certas tarefas que exigem períodos de jornadas longas e não
-usuais, como a coleta de dados, uma disciplina intensiva, ou finalizar o
-texto da qualificação. Há um risco grande de confundir esta liberdade de
-gestão do horário e a sucessão de rotinas diferentes com falta de
-rotina. Por isso, capacidade de planejamento é tão vital para cientistas
-como suas ideias, seu conhecimento ou sua capacidade de trabalho.
+Não trate sua pós-graduação como um trabalho de horário fixo de 40
+horas semanais, pois a pesquisa é um trabalho por demanda, não por
+jornada.  Todo pesquisador e pesquisadora têm liberdade para gerir seu
+horário, pois há certas tarefas que exigem períodos de jornadas longas
+e não usuais, como a coleta de dados, uma disciplina intensiva, ou
+finalizar o texto da qualificação. Há um risco grande de confundir
+esta liberdade de gestão do horário e a sucessão de rotinas diferentes
+com falta de rotina. Por isso, capacidade de planejamento é tão vital
+para cientistas como suas ideias, seu conhecimento ou sua capacidade
+de trabalho. Outro equívoco comum é a crença que trabalho duro, como
+um campo especialmente difícil, é sinônimo de qualidade de uma
+pesquisa.
 
-Outro equívoco comum é a crença que trabalho duro, como um campo
-especialmente difícil, é sinônimo de qualidade de uma pesquisa. Sem
-dúvida, há momentos de trabalho intenso na pós-graduação, mas eles só
-farão sentido dentro de um planejamento maior. Para o exame de ingresso
-você apresentou um projeto com um cronograma de execução. Reavalie este
-cronograma cuidadosamente e verifique se todas as metas para concluir
-sua pós-graduação estão definidas com a clareza, se a cada meta está
-atribuído um prazo realista e estabeleça critérios concretos para
-avaliar se você alcançou cada uma de suas metas. Além de dar sentido aos
-momentos críticos de sua pós-graduação, com um bom cronograma você pode
-se preparar para eles e ainda ter tempo para seu lazer, descanso e vida
-pessoal.
+Sem dúvida, há momentos de trabalho intenso na pós-graduação, mas eles
+só farão sentido dentro de um planejamento maior. Por isso, é
+importante definir com seu/sua orientador(a) um cronograma para sua
+pós-graduação com prazos realistas e critérios concretos para avaliar
+se você alcançou cada uma de suas etapas. Além de dar sentido aos
+momentos críticos de sua pós-graduação, com um bom cronograma você
+pode se preparar para eles e ainda ter tempo para seu lazer, descanso
+e vida pessoal. Assim, é muito importante que seu cronograma inclua 
+seus períodos de [recesso laboral anual](#sec:recesso-laboral).
 
 ### Ordem e organização
 
-É evidente que não se pode chegar a fazer tudo o que se deseja ao longo
-da vida, simplesmente porque não há tempo suficiente. O problema,
-portanto, é o que fazer e o que deixar de fazer. Essa decisão não deve
-ser tomada por capricho. Trata-se de uma tentação comum fazer o urgente
-antes do importante, o fácil antes do difícil, o que termina rápido
-antes do que requer um esforço de longa duração. A ordem e a
-organização, que são virtudes que também dependem muito dos
-orientadores, são a melhor forma de lidar com esses conflitos. Alguns
-detalhes informativos das virtudes da ordem e da organização são, por
-exemplo, a pontualidade e o cumprimento de prazos. Quando não há ordem e
-organização na cabeça, acabamos sempre por escolher as atividades que
-mais nos apetecem ou aquilo que nos parece urgentíssimo, mas que pode
-não ser a melhor escolha no momento. Como tudo mais em nossa formação,
-trata-se de um aprendizado contínuo. Busque conversar a respeito com
-colegas, docentes, orientador(a) e seu comitê.
+É evidente que não se pode chegar a fazer tudo o que se deseja ao
+longo da vida, simplesmente porque não há tempo suficiente. O
+problema, portanto, é o que fazer e o que deixar de fazer. Há uma
+tentação comum de fazer o urgente antes do importante, o fácil antes
+do difícil, o que termina rápido antes do que requer um esforço de
+longa duração. A ordem e a organização, que são virtudes que também
+dependem muito dos orientadores, são a melhor forma de lidar com esses
+conflitos. Faz parte das virtudes da ordem e da organização a
+pontualidade e o cumprimento de prazos. Como tudo mais em nossa
+formação, trata-se de um aprendizado contínuo. Busque conversar a
+respeito com colegas, docentes, orientador(a) e seu comitê.
 
 
 ### Você faz parte de um laboratório
 
 Durante a sua pós-graduação você fará parte de um laboratório que
-possivelmente incluirá, além de seu/sua orientador(a), pesquisadores de
-pós-doutorado e alunos(as) em diferentes fases de suas carreiras, desde
-estudantes de iniciação científica até estudantes no fim do doutorado.
-Além disso, alguns de nossos docentes possuem laboratórios coletivos,
-dos quais participam estudantes e professores com interesses distintos
-e, muitas vezes, complementares ao seu. Aproveite essa oportunidade para
-conhecer outros pesquisadores e aprender mais sobre a pesquisa que eles
-desenvolvem. Estude cuidadosamente os trabalhos publicados pelo
-laboratório de pesquisa do qual você faz parte. Afinal, você escolheu
-trabalhar neste laboratório porque as questões que este grupo de
-pesquisadores quer responder são próximas às do seu próprio interesse,
-não é mesmo?
+possivelmente incluirá, além de seu/sua orientador(a), pesquisadores
+de pós-doutorado e alunos(as) em diferentes fases de suas carreiras,
+desde estudantes de iniciação científica até estudantes no fim do
+doutorado.  Além disso, alguns de nossos docentes possuem laboratórios
+coletivos, dos quais participam estudantes e professores com
+interesses distintos e, muitas vezes, complementares ao seu. Aproveite
+essa oportunidade para conhecer outros(as) pesquisadores(as) e
+aprender mais sobre a pesquisa que essas pessoas desenvolvem. Se você
+escolheu trabalhar nesse laboratório, espera-se que as questões que o
+grupo quer responder são próximas às do seu próprio interesse.
 
-Complementarmente, informe-se sobre os trabalhos e atividades
+Também é muito enriquecedor conhecer os trabalhos e atividades
 desenvolvidos em outros laboratórios. Integrar-se às atividades de
 outros laboratórios pode ser uma excelente forma de aprimorar sua
 formação e, ao mesmo tempo, contribuir com o desenvolvimento de outros
@@ -950,10 +942,7 @@ dados sem teoria é caos"*. Durante a pós-graduação, é importante que
 você identifique as disciplinas que irão ajudá-lo a entrar em contato
 com a literatura pertinente da sua área de estudo e a lê-la de maneira
 crítica. Além disso, desenvolva o hábito de consultar os principais
-periódicos das áreas relacionadas ao seu projeto. A maior parte dos
-principais periódicos sobre ecologia possui um sistema de notificação
-por correio eletrônico que permitirá você sempre se manter informado
-sobre o que está acontecendo na sua área. Note, entretanto, que para
+periódicos das áreas relacionadas ao seu projeto. Note, entretanto, que para
 desenvolver seu projeto, você provavelmente necessitará não só de muito
 conhecimento sobre a área principal do projeto, mas também de outras
 áreas relacionadas.
@@ -962,7 +951,7 @@ conhecimento sobre a área principal do projeto, mas também de outras
 
 Formular boas perguntas é um desafio em qualquer área da ciência,
 especialmente no início de carreira. Diante dessa dificuldade, é
-importante que jovens ecólogos tenham discernimento para responder uma
+importante que jovens pesquisadores/as tenham reflitam sobre uma
 questão crucial: estou respondendo perguntas interessantes ou minhas
 perguntas são triviais? A resposta depende do momento de sua formação, e
 de vários outros contextos, como o estado da área de conhecimento de sua
@@ -973,11 +962,11 @@ experientes, a começar pelo(a) seu(sua) orientador(a), e seu Comitê de
 Orientação. O fundamental é ter clareza de todos os elementos que contam
 para a relevância de uma questão de pesquisa para a sua formação e para
 sua área de conhecimento. Depende também da viabilidade de se investigar
-esta questão, dentro dos prazos e recursos que você terá. Um excelente
+a questão, dentro dos prazos e recursos que você terá. Um excelente
 roteiro geral para essa reflexão é o artigo:
 
-Alon, U., 2009. How to choose a good scientific problem. *Molecular
-cell, 35(6)*, pp.726-728.
+Alon, U., 2009. How to choose a good scientific problem. ]*Molecular
+cell, 35(6)*, pp.726-728](https://www.sciencedirect.com/science/article/pii/S1097276509006418).
 
 Especificamente no contexto da pesquisa em ecologia e evolução, há dois
 tipos de perguntas que são em geral consideradas triviais, e que você
@@ -1006,11 +995,11 @@ Muitas vezes perguntamos aos nossos colegas com o que eles trabalham e
 recorrentemente ouvimos como resposta o nome de uma espécie ou de um
 táxon, um tipo de ambiente, um local, alguma interação particular entre
 dois táxons. Esses elementos podem fazer parte da sua questão de
-pesquisa, mas não são uma questão em si.
+pesquisa como objetos ou situações de estudo, mas não são uma questão em si.
 
 Quando você se fizer esta pergunta ou respondê-la para outras pessoas,
-você deve ser capaz de expor claramente e em poucas palavras a questão
-científica que você pretende investigar e qual a relevância dessa
+você deve ser capaz de expor claramente e em poucas palavras uma **questão
+científica** a respeito desses objetos ou situaões, e qual a relevância dessa
 questão para o seu campo de conhecimento.
 
 ### Use bem a estatística
@@ -1024,24 +1013,17 @@ mas dedicam-se a compreender criticamente e operacionalmente pelo menos
 uma delas.
 
 **Não é preciso ser estatístico(a) para usar bem a estatística na
-pesquisa científica. Mas é preciso conhecer a lógica das rotinas que vai
-usar**. Assim, basta que a estatística não seja para você uma caixa
-preta onde entram dados e de onde saem resultados. Esse bom entendimento
-operacional da estatística é um objetivo de longo prazo que demanda
-muito estudo e, em muitos casos, o aprendizado de uma linguagem
-computacional que o livre da camisa de força dos pacotes estatísticos.
-Por isso, comece logo sua educação de pesquisador(a) que faz uso
-consciente da estatística. Para ajudá-la(o), o PPGE- USP oferece
-disciplinas básicas como *Planejamento e Análise de Dados em Ecologia*
-[^26] e *Uso da Linguagem R para Análise de Dados em Ecologia* [^27],
-além de outras mais avançadas como *Modelagem Estatística para Ecologia
-e Recursos Naturais* [^28] ou ainda *Tópicos Avançados em Ecologia*.
-
-[^26]: <http://labtrop.ib.usp.br/doku.php?id=cursos:planeco/>
-
-[^27]: <http://ecor.ib.usp.br>
-
-[^28]: <https://bie5781.github.io/2026/>
+pesquisa científica. Mas é preciso conhecer a lógica das rotinas que
+vai usar**. Assim, basta que a estatística não seja para você uma
+caixa preta onde entram dados e de onde saem resultados. Esse bom
+entendimento operacional da estatística é um objetivo de longo prazo
+que demanda muito estudo e, em muitos casos, o aprendizado de uma
+linguagem computacional que o livre da camisa de força dos pacotes
+estatísticos.  Por isso, comece logo sua educação de pesquisador(a)
+que faz uso consciente da estatística. Para ajudá-la(o), o PPGE- USP
+oferece regularmente [disciplinas básicas sobre delineamento e
+análise](#sec:disciplinas). Também são oferecidas disciplinas de
+métodos e análises a intervalos maiores.
 
 ### Aprenda a expressar suas ideias e resultados para seus pares
 
@@ -1065,11 +1047,8 @@ de forma escrita. Esta é uma habilidade para a qual estudantes recebem
 em geral pouco treinamento formal durante a graduação, o que pode levar
 a dificuldades na pós-graduação para escrever projetos, dissertações,
 teses ou artigos. Aproveite sua pós-graduação para exercitar a redação
-de textos científicos. Temos a disciplina *Ecologia de Campo* [^29] e
-outras em que entre as habilidades exercitadas está o treinamento na
-lógica da pesquisa e a comunicação científica.
+de textos científicos. Temos  disciplinas de planejamento de pesquisa, redação científica e comunicação oral, entre outras, para o treinamento na lógica da pesquisa e a comunicação científica.
 
-[^29]: <http://ecologia.ib.usp.br/curso/>
 
 ### Exponha-se às críticas e comentários dos seus pares
 
