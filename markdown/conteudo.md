@@ -700,39 +700,33 @@ Uma vez que vários desses comportamentos ainda são comuns no nosso
 dia-a-dia, apresentamos uma lista que pode ajudar a identificá-los,
 evitá-los e denunciá-los.
 
-comportamento intimidador:
-:   palavras abusivas, intimidadoras, humilhantes ou ameaçadoras podem
-    gerar estresse e constrangimento. Caracterizam assédio moral e as
-    vítimas são comumente grupos vulneráveis e minorias sociais.
-
-piadas de mau gosto:
-:   qual o intuito da "brincadeira"? Se ela faz alguém se sentir mal, a
-    piada está deixando de cumprir seu intuito. A falta de reação
-    pública não significa aceitação, pois nem sempre há espaço para a
-    pessoa constrangida se manifestar. No fundo, essas "brincadeiras" só
-    reforçam estereótipos e vieses, explícitos ou implícitos.
-
-toques inconvenientes:
-:   contatos físicos invasivos, abusivos e insistentes geram desconforto
-    e constrangimento, devendo ser evitados, sendo comum viés de gênero
-    e de posição hierárquicas na frequência e tipo desse contato.
-
-imagens ofensivas ou que reforçam estereótipos e preconceitos:
-:   deve-se tomar cuidado com as imagens veiculadas em apresentações e
+-   **Comportamento intimidador:** palavras abusivas, intimidadoras,
+    humilhantes ou ameaçadoras podem gerar estresse e constrangimento.
+    Caracterizam assédio moral e as vítimas são comumente grupos
+    vulneráveis e minorias sociais.
+-   **Piadas de mau gosto:** qual o intuito da "brincadeira"? Se ela faz
+    alguém se sentir mal, a piada está deixando de cumprir seu intuito.
+    A falta de reação pública não significa aceitação, pois nem sempre
+    há espaço para a pessoa constrangida se manifestar. No fundo, essas
+    "brincadeiras" só reforçam estereótipos e vieses, explícitos ou
+    implícitos.
+-   **Toques inconvenientes:** contatos físicos invasivos, abusivos e
+    insistentes geram desconforto e constrangimento, devendo ser
+    evitados, sendo comum viés de gênero e de posição hierárquicas na
+    frequência e tipo desse contato.
+-   **Imagens ofensivas ou que reforçam estereótipos e preconceitos:**
+    deve-se tomar cuidado com as imagens veiculadas em apresentações e
     palestras, evitando aquelas que reforçam estereótipos de gênero
     (como a objetificação da mulher e homofobia), de raça ou qualquer
     outro.
-
-perseguição (*"stalking"*):
-:   importunação, perseguição obsessiva e insistente devem ser
-    denunciados, não sendo aceitáveis em nossa comunidade.
-
-tratamento discriminatório:
-:   deve-se dar chances e oportunidades iguais a todos(as) em ambientes
-    de trabalho, evitando associações entre tarefas específicas e
-    estereótipos de qualquer tipo, os quais têm prejudicado a formação
-    profissional de pessoas em grupos que sofrem discriminação, como as
-    mulheres, negros, indígenas, LBGTQI+.
+-   **Perseguição (*"stalking"*):** importunação, perseguição obsessiva
+    e insistente devem ser denunciados, não sendo aceitáveis em nossa
+    comunidade.
+-   **Tratamento discriminatório:** deve-se dar chances e oportunidades
+    iguais a todos(as) em ambientes de trabalho, evitando associações
+    entre tarefas específicas e estereótipos de qualquer tipo, os quais
+    têm prejudicado a formação profissional de pessoas em grupos que
+    sofrem discriminação, como as mulheres, negros, indígenas, LBGTQI+.
 
 Se você vivenciou ou presenciou situações como as descritas acima,
 busque apoio institucional junto à secretaria do PPGE, nossa Comissão
