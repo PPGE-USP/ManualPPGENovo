@@ -732,16 +732,18 @@ Se você vivenciou ou presenciou situações como as descritas acima,
 busque apoio institucional junto à secretaria do PPGE, nossa Comissão
 Permanente para Ações Afirmativas, ou a representação discente.
 
-Nosso Instituto tem, ainda, a Comissão de Inclusão e Pertecimento
-(<https://cip.ib.usp.br/>) para qualquer demanda sobre assédio ou para
-acessbilidade, e a comissão IB Mulheres (<mulheres@ib.usp.br>), para
-casos de discriminação e violência de gênero
-(<https://mulheres.ib.usp.br/>).
+Nosso Instituto tem, ainda, a Comissão de Inclusão e Pertencimento
+ [^cip] para qualquer demanda sobre assédio ou para acessibilidade, e
+ a comissão IB Mulheres [^ibmulheres], para casos de discriminação e
+ violência de gênero.
 
 Todas estas instâncias tratarão com sigilo,
-seriedade e respeito qualquer caso desta natureza, relatados pelos(as)
-afetados(as) ou terceiros(as). Os(As) representantes discentes junto ao
-PPGE também têm experiência em ajudar nestes casos. 
+seriedade e respeito qualquer caso dessa natureza, relatados pelos(as)
+afetados(as) ou terceiros(as). 
+
+[^cip]: <https://cip.ib.usp.br/>
+[^ibmulheres]: Veja o site <https://mulheres.ib.usp.br/> ou entre em contato pelo email <mulheres@ib.usp.br> 
+
 
 ## Relação aluno(a)/orientador(a)
 
@@ -752,7 +754,7 @@ de cada um não estão claras ou são divergentes. Pensando em minimizar
 eventuais problemas, listamos algumas dicas que podem guiar essa relação
 [^25].
 
-[^25]: As dicas aqui apresentadas são baseadas [neste texto]((https://web.archive.org/web/20240711094447/https://pesquisatec.com/blog/orientadores) de Adrian Sgarbi.
+[^25]: As dicas aqui apresentadas são baseadas [neste texto](https://web.archive.org/web/20240711094447/https://pesquisatec.com/blog/orientadores) de Adrian Sgarbi.
 
 ### O que esperar do(a) orientador(a)?
 
