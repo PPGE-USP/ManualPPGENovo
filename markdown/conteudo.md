@@ -1,4 +1,4 @@
-# Bem-vindo(a) {#chap:aprest}
+# Bem-vinda, bem-vindo, bem-vinde {#chap:aprest}
 
 Parabéns! Você acaba de ingressar no Programa de Pós-Graduação em
 Ecologia da Universidade de São Paulo (PPGE-USP). Toda a equipe do
@@ -16,13 +16,19 @@ Você deve conhecer as normas consultando as seguintes páginas na
 internet:
 
 PPGE-USP:
-:   <http://www.posecologia.ib.usp.br>
+:   <https://posecologia.ib.usp.br/>
 
 Comissão de Pós-Graduação do IBUSP:
-:   <http://pos.ib.usp.br/>
+:   <https://pos.ib.usp.br/>
 
-Pró-Reitoria de Pós-graduação USP:
-:   <http://www.usp.br/prpg/>
+### Dúvidas frequentes
+
+Também recomendamos que você visita a seção de ** Orientações** />
+**Perguntas Frequentes** no site do PPGE, em especial:
+
+* [Para ingressantes](https://posecologia.ib.usp.br/2017-07-15-05-12-12/2017-07-17-19-06-38/faq-ingressantes.html)
+* [Bolsas](https://posecologia.ib.usp.br/2017-07-15-05-12-12/2017-07-17-19-06-38/bolsas-faq.html)
+
 
 ## Nosso programa
 
@@ -44,12 +50,11 @@ Para tanto, buscamos oferecer um ambiente estimulante de aprendizado em:
 5.  Aproximação da pesquisa com a prática, com compromisso social.
 
 Adicionalmente, proporcionamos condições para o debate e a divulgação
-dos trabalhos científicos, tanto em âmbito nacional como internacional.
-Nosso mestrado foi criado em 1982 e o doutorado em 1993. Até o final de
-2020, formamos 451 profissionais, sendo que 343 cursaram o mestrado, 190
-cursaram o doutorado e 82 cursaram ambos e hoje atuam em diversas áreas,
-tanto no meio acadêmico como em órgãos governamentais, setor privado e
-organizações não governamentais.
+dos trabalhos científicos, tanto em âmbito nacional como
+internacional.  Nosso mestrado foi criado em 1982 e o doutorado
+em 1993. Já formamos mais de 500 profissionais, que atuam em diversas
+áreas, tanto no meio acadêmico como em órgãos governamentais, setor
+privado e organizações não governamentais [^egressos].
 
 O PPGE-USP tem orientadores e orientadoras em três subáreas: i) Ecologia
 aplicada (conservação, restauração e educação); ii) Ecologia de
@@ -57,6 +62,8 @@ Ecossistemas, de Populações e de Comunidades; iii) Ecologia Evolutiva e
 Comportamental. Em nossa página na internet você encontrará a lista dos
 orientadores credenciados, *links* para suas páginas e currículos, e
 informações para contato.
+
+[^egressos]: para a lista de egressos e seus destinos profissionais veja em nosso site: https://posecologia.ib.usp.br/programa/2017-07-14-21-28-09/egressos.html
 
 ## A Comissão Coordenadora do Programa {#sec:CCP}
 
@@ -80,7 +87,7 @@ todos estudantes e docentes do PPGE-USP**. As datas e horários das
 reuniões estão em nossa página na internet, na seção *Normas* \>
 *Reuniões da Comissão*.
 
-### Comissão Permanente para Ações Afirmativas - CoPAF
+## Comissão Permanente para Ações Afirmativas - CoPAF {#sec:Copaf}
 
 A CoPAF é uma comissão auxiliar da CCP, que dá suporte à implementação
 de ações afirmativas no PPGE-USP e zela para que estas ações sejam
@@ -95,8 +102,16 @@ efetivas assegurando permanência e pertencimento, através de:
 -   Promover ações para fomentar uma cultura inclusiva no programa.
 
 A CoPAF é por representantes discentes, docentes, de funcionários e de
-coletivos de pessoas com direito às ações afirmativas. Para saber mais,
-veja em nosso site a seção "O Programa" \> "Ações Afirmativas".
+coletivos de pessoas com direito às ações afirmativas. Para saber mais, visite <https://copafppgecousp.wixsite.com/copaf-ppg-eco>
+
+### Inclusão e acessibilidade
+
+O programa de pós-graduação em ecologia está comprometido em propiciar
+acesso e permanência a todos, todas e todes de forma democrática e
+segura. Para conhecer mais, Para saber mais, veja em nosso site a
+seção "*Inclusão e acessibilidade*".
+
+
 
 # Etapas de sua pós-graduação
 
@@ -147,8 +162,7 @@ BIE5793
     condensada, cinco semanas no primeiro semestre.
 
 BIE5778
-:   Ecologia de Comunidades[^4], condensada, quatro semanas no segundo
-    semestre.
+:   Ecologia de Comunidades[^4], condensada, quatro semanas no primeiro semestre (entre a última semana de janeiro e primeira semana de março).
 
 BIE5782
 :   Uso da Linguagem R para Análise de Dados em Ecologia[^5],
@@ -244,15 +258,28 @@ Terceira reunião:
 :   até o 30º mês após seu ingresso no Programa.
 
 Quarta reunião:
-:   no máximo 6 meses antes do prazo de depósito.
+:   até o 44º mês após seu ingresso no Programa.
 
-#### Objetivos das reuniões de Comitê
+#### Prazos dos Comitês do Doutorado Direto
+
+Indicação do Comitê:
+:   até 5 meses após seu ingresso no Programa.
 
 Primeira reunião:
-:   Temas sugeridos para discussão com o comitê: (1) bases teóricas do
-    projeto, (2) delineamento amostral ou experimental do projeto, (3)
-    cronograma do projeto, (4) sugestões de disciplinas a serem cursadas
-    pelo(a) aluno(a).
+:   até o 6º mês após seu ingresso no Programa.
+
+Segunda reunião:
+:   até o 18º mês após seu ingresso no Programa.
+
+Terceira reunião:
+:   até o 36º mês após seu ingresso no Programa.
+
+Quarta reunião:
+:   até o 48º mês após seu ingresso no Programa.
+
+Quarta reunião:
+:   até o 56º mês após seu ingresso no Programa.
+
 
 ## Exame de qualificação {#sec:qualif}
 
@@ -747,62 +774,19 @@ tratamento discriminatório:
     mulheres, negros, indígenas, LBGTQI+.
 
 Se você vivenciou ou presenciou situações como as descritas acima,
-busque apoio institucional. A Secretaria do PPGE trata com sigilo,
+busque apoio institucional junto à secretaria do PPGE, nossa Comissão
+Permanente para Ações Afirmativas, ou a representação discente.
+
+Nosso Instituto tem, ainda, a Comissão de Inclusão e Pertecimento
+(<https://cip.ib.usp.br/>) para qualquer demanda sobre assédio ou para
+acessbilidade, e a comissão IB Mulheres (<mulheres@ib.usp.br>), para
+casos de discriminação e violência de gênero
+(<https://mulheres.ib.usp.br/>).
+
+Todas estas instâncias tratarão com sigilo,
 seriedade e respeito qualquer caso desta natureza, relatados pelos(as)
 afetados(as) ou terceiros(as). Os(As) representantes discentes junto ao
-PPGE também têm experiência em ajudar nestes casos. Nosso Instituto tem
-ainda a comissão IB Mulheres (<mulheres@ib.usp.br>), para casos de
-discriminação e violência de gênero (<https://mulheres.ib.usp.br/>).
-
-## A pesquisa não tem uma jornada de trabalho usual[^24] {#jornada}
-
-[^24]: Esta seção e as seguintes deste capítulo são livremente
-    inspiradas na resenha "On being a successful graduate student in the
-    sciences", do Dr. John N. Thompson (University of California, Santa
-    Cruz, E-mail: <thompson@biology.ucsc.edu>). O John é um colaborador
-    regular de nosso programa e somos gratos a ele pela permissão de uso
-    de seu material.
-
-Não trate sua pós-graduação como um trabalho de horário fixo de 40 horas
-semanais, pois a pesquisa é um trabalho por demanda, não por jornada.
-Todo pesquisador e pesquisadora têm liberdade para gerir seu horário,
-pois há certas tarefas que exigem períodos de jornadas longas e não
-usuais, como a coleta de dados, uma disciplina intensiva, ou finalizar o
-texto da qualificação. Há um risco grande de confundir esta liberdade de
-gestão do horário e a sucessão de rotinas diferentes com falta de
-rotina. Por isso, capacidade de planejamento é tão vital para cientistas
-como suas ideias, seu conhecimento ou sua capacidade de trabalho.
-
-Outro equívoco comum é a crença que trabalho duro, como um campo
-especialmente difícil, é sinônimo de qualidade de uma pesquisa. Sem
-dúvida, há momentos de trabalho intenso na pós-graduação, mas eles só
-farão sentido dentro de um planejamento maior. Para o exame de ingresso
-você apresentou um projeto com um cronograma de execução. Reavalie este
-cronograma cuidadosamente e verifique se todas as metas para concluir
-sua pós-graduação estão definidas com a clareza, se a cada meta está
-atribuído um prazo realista e estabeleça critérios concretos para
-avaliar se você alcançou cada uma de suas metas. Além de dar sentido aos
-momentos críticos de sua pós-graduação, com um bom cronograma você pode
-se preparar para eles e ainda ter tempo para seu lazer, descanso e vida
-pessoal.
-
-## Ordem e organização
-
-É evidente que não se pode chegar a fazer tudo o que se deseja ao longo
-da vida, simplesmente porque não há tempo suficiente. O problema,
-portanto, é o que fazer e o que deixar de fazer. Essa decisão não deve
-ser tomada por capricho. Trata-se de uma tentação comum fazer o urgente
-antes do importante, o fácil antes do difícil, o que termina rápido
-antes do que requer um esforço de longa duração. A ordem e a
-organização, que são virtudes que também dependem muito dos
-orientadores, são a melhor forma de lidar com esses conflitos. Alguns
-detalhes informativos das virtudes da ordem e da organização são, por
-exemplo, a pontualidade e o cumprimento de prazos. Quando não há ordem e
-organização na cabeça, acabamos sempre por escolher as atividades que
-mais nos apetecem ou aquilo que nos parece urgentíssimo, mas que pode
-não ser a melhor escolha no momento. Como tudo mais em nossa formação,
-trata-se de um aprendizado contínuo. Busque conversar a respeito com
-colegas, docentes, orientador(a) e seu comitê.
+PPGE também têm experiência em ajudar nestes casos. 
 
 ## Relação aluno(a)/orientador(a)
 
@@ -813,8 +797,7 @@ de cada um não estão claras ou são divergentes. Pensando em minimizar
 eventuais problemas, listamos algumas dicas que podem guiar essa relação
 [^25].
 
-[^25]: As dicas aqui apresentadas são baseadas neste texto de Adrian
-    Sgarbi, do Pesquisatec Blog: <https://goo.gl/PFVRGW>
+[^25]: As dicas aqui apresentadas são baseadas [neste texto]((https://web.archive.org/web/20240711094447/https://pesquisatec.com/blog/orientadores) de Adrian Sgarbi.
 
 ### O que esperar do(a) orientador(a)?
 
@@ -929,7 +912,59 @@ temática:
 3.  Acker *et al*. (1994). Thesis supervision in the social sciences:
     managed or negotiated. *Higher Education*, 28: 483-498.
 
-## Você faz parte de um laboratório
+## Dicas adicionais[^24]
+### A pesquisa não tem uma jornada de trabalho usual {#jornada}
+
+[^24]: Esta seção e as seguintes deste capítulo são livremente
+    inspiradas na resenha "On being a successful graduate student in the
+    sciences", do Dr. John N. Thompson (University of California, Santa
+    Cruz, E-mail: <thompson@biology.ucsc.edu>). O John é um colaborador
+    regular de nosso programa e somos gratos a ele pela permissão de uso
+    de seu material.
+
+Não trate sua pós-graduação como um trabalho de horário fixo de 40 horas
+semanais, pois a pesquisa é um trabalho por demanda, não por jornada.
+Todo pesquisador e pesquisadora têm liberdade para gerir seu horário,
+pois há certas tarefas que exigem períodos de jornadas longas e não
+usuais, como a coleta de dados, uma disciplina intensiva, ou finalizar o
+texto da qualificação. Há um risco grande de confundir esta liberdade de
+gestão do horário e a sucessão de rotinas diferentes com falta de
+rotina. Por isso, capacidade de planejamento é tão vital para cientistas
+como suas ideias, seu conhecimento ou sua capacidade de trabalho.
+
+Outro equívoco comum é a crença que trabalho duro, como um campo
+especialmente difícil, é sinônimo de qualidade de uma pesquisa. Sem
+dúvida, há momentos de trabalho intenso na pós-graduação, mas eles só
+farão sentido dentro de um planejamento maior. Para o exame de ingresso
+você apresentou um projeto com um cronograma de execução. Reavalie este
+cronograma cuidadosamente e verifique se todas as metas para concluir
+sua pós-graduação estão definidas com a clareza, se a cada meta está
+atribuído um prazo realista e estabeleça critérios concretos para
+avaliar se você alcançou cada uma de suas metas. Além de dar sentido aos
+momentos críticos de sua pós-graduação, com um bom cronograma você pode
+se preparar para eles e ainda ter tempo para seu lazer, descanso e vida
+pessoal.
+
+### Ordem e organização
+
+É evidente que não se pode chegar a fazer tudo o que se deseja ao longo
+da vida, simplesmente porque não há tempo suficiente. O problema,
+portanto, é o que fazer e o que deixar de fazer. Essa decisão não deve
+ser tomada por capricho. Trata-se de uma tentação comum fazer o urgente
+antes do importante, o fácil antes do difícil, o que termina rápido
+antes do que requer um esforço de longa duração. A ordem e a
+organização, que são virtudes que também dependem muito dos
+orientadores, são a melhor forma de lidar com esses conflitos. Alguns
+detalhes informativos das virtudes da ordem e da organização são, por
+exemplo, a pontualidade e o cumprimento de prazos. Quando não há ordem e
+organização na cabeça, acabamos sempre por escolher as atividades que
+mais nos apetecem ou aquilo que nos parece urgentíssimo, mas que pode
+não ser a melhor escolha no momento. Como tudo mais em nossa formação,
+trata-se de um aprendizado contínuo. Busque conversar a respeito com
+colegas, docentes, orientador(a) e seu comitê.
+
+
+### Você faz parte de um laboratório
 
 Durante a sua pós-graduação você fará parte de um laboratório que
 possivelmente incluirá, além de seu/sua orientador(a), pesquisadores de
@@ -951,7 +986,7 @@ outros laboratórios pode ser uma excelente forma de aprimorar sua
 formação e, ao mesmo tempo, contribuir com o desenvolvimento de outros
 laboratórios.
 
-## Teoria é fundamental
+### Teoria é fundamental
 
 Segundo o economista Edward E. Lawler *"teoria sem dados é fantasia, mas
 dados sem teoria é caos"*. Durante a pós-graduação, é importante que
@@ -966,7 +1001,7 @@ desenvolver seu projeto, você provavelmente necessitará não só de muito
 conhecimento sobre a área principal do projeto, mas também de outras
 áreas relacionadas.
 
-## Suas perguntas são interessantes ou triviais?
+### Suas perguntas são interessantes ou triviais?
 
 Formular boas perguntas é um desafio em qualquer área da ciência,
 especialmente no início de carreira. Diante dessa dificuldade, é
@@ -1008,7 +1043,7 @@ deveria evitar na sua dissertação ou na sua tese:
     estudados. O mesmo argumento se aplica a escolha de ambientes ou
     sistemas de estudo.
 
-## A resposta para a pergunta "Com o que você trabalha?"
+### A resposta para a pergunta "Com o que você trabalha?"
 
 Muitas vezes perguntamos aos nossos colegas com o que eles trabalham e
 recorrentemente ouvimos como resposta o nome de uma espécie ou de um
@@ -1021,7 +1056,7 @@ você deve ser capaz de expor claramente e em poucas palavras a questão
 científica que você pretende investigar e qual a relevância dessa
 questão para o seu campo de conhecimento.
 
-## Use bem a estatística
+### Use bem a estatística
 
 A estatística é o conhecimento instrumental mais importante hoje para a
 biologia, além da língua inglesa. É a análise estatística que liga
@@ -1049,9 +1084,9 @@ e Recursos Naturais* [^28] ou ainda *Tópicos Avançados em Ecologia*.
 
 [^27]: <http://ecor.ib.usp.br>
 
-[^28]: <http://cmq.esalq.usp.br/BIE5781>
+[^28]: <https://bie5781.github.io/2026/>
 
-## Aprenda a expressar suas ideias e resultados para seus pares
+### Aprenda a expressar suas ideias e resultados para seus pares
 
 Durante sua carreira como pesquisador(a), você passará muito tempo
 tentando explicar conceitos, hipóteses e resultados para seus pares.
@@ -1079,7 +1114,7 @@ lógica da pesquisa e a comunicação científica.
 
 [^29]: <http://ecologia.ib.usp.br/curso/>
 
-## Exponha-se às críticas e comentários dos seus pares
+### Exponha-se às críticas e comentários dos seus pares
 
 Atribui-se ao astrônomo Johannes Kepler a frase *"prefiro a crítica mais
 dura de uma pessoa inteligente à aprovação irrefletida de uma
@@ -1091,7 +1126,7 @@ comentários dos nossos pares, assim como **a maturidade de compreender
 que as críticas são direcionadas ao seu trabalho e não a você como
 indivíduo**, são passos importantes na sua formação como pesquisador(a).
 
-## Lembre-se que fazer ciência é uma atividade social
+### Lembre-se que fazer ciência é uma atividade social
 
 Você não poderá fazer muito progresso como pesquisador(a) a menos que
 você esteja disposto a procurar ajuda de outras pessoas e, em retorno,
