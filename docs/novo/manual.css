@@ -234,6 +234,29 @@ h1 a.ancora, h2 a.ancora, h3 a.ancora, h4 a.ancora {
   .conteudo dt { background: transparent; }
 }
 
+/* tabelas */
+.conteudo table {
+  width: 100%; border-collapse: separate; border-spacing: 0; margin: 0 0 1.75em;
+  background: var(--superficie); border: 1px solid var(--linha); border-radius: var(--raio);
+  box-shadow: var(--sombra); overflow: hidden; font-variant-numeric: tabular-nums;
+}
+.conteudo caption {
+  caption-side: bottom; text-align: left; font-size: .92rem; color: var(--texto-suave);
+  padding: .6rem .25rem 0;
+}
+.conteudo th, .conteudo td { padding: .65rem 1rem; border-top: 1px solid var(--linha); }
+.conteudo thead th {
+  border-top: 0; background: var(--fundo-alt); color: var(--verde); font-weight: 700;
+  font-size: .95rem; line-height: 1.3; vertical-align: bottom;
+}
+.conteudo tbody td:first-child { font-weight: 600; }
+.conteudo tbody td:not(:first-child) { font-size: 1.15rem; font-weight: 600; color: var(--verde-claro); }
+.conteudo tbody tr:hover td { background: color-mix(in srgb, var(--musgo) 8%, transparent); }
+@media (max-width: 40rem) {
+  .conteudo th, .conteudo td { padding: .55rem .5rem; }
+  .conteudo thead th { font-size: .85rem; }
+}
+
 /* links longos não estouram a coluna */
 .conteudo a { overflow-wrap: anywhere; }
 

@@ -229,56 +229,17 @@ orientador(a) e seu comitê. As normas e recomendações relativas aos
 Comitês de Acompanhamento estão em nossa página na internet, seção
 *Normas* \> *Do Programa* \> *Comitês*. Esteja atenta(o) aos prazos:
 
-#### Prazos dos Comitês do Mestrado
+| Etapa                | Mestrado | Doutorado | Doutorado direto |
+|:---------------------|:--------:|:---------:|:----------------:|
+| Indicação do Comitê  |    5     |     5     |        5         |
+| Primeira reunião     |    6     |     6     |        6         |
+| Segunda reunião      |    14    |    18     |        18        |
+| Terceira reunião     |    24    |    30     |        36        |
+| Quarta reunião       |    --    |    44     |        48        |
+| Quinta reunião       |    --    |    --     |        56        |
 
-Indicação do Comitê:
-:   até 5 meses após seu ingresso no Programa.
-
-Primeira reunião:
-:   até o 6º mês após seu ingresso no Programa.
-
-Segunda reunião:
-:   até o 14º mês após seu ingresso no Programa.
-
-Terceira reunião:
-:   até o 24º mês após seu ingresso no Programa.
-
-#### Prazos dos Comitês do Doutorado
-
-Indicação do Comitê:
-:   até 5 meses após seu ingresso no Programa.
-
-Primeira reunião:
-:   até o 6º mês após seu ingresso no Programa.
-
-Segunda reunião:
-:   até o 18º mês após seu ingresso no Programa.
-
-Terceira reunião:
-:   até o 30º mês após seu ingresso no Programa.
-
-Quarta reunião:
-:   até o 44º mês após seu ingresso no Programa.
-
-#### Prazos dos Comitês do Doutorado Direto
-
-Indicação do Comitê:
-:   até 5 meses após seu ingresso no Programa.
-
-Primeira reunião:
-:   até o 6º mês após seu ingresso no Programa.
-
-Segunda reunião:
-:   até o 18º mês após seu ingresso no Programa.
-
-Terceira reunião:
-:   até o 36º mês após seu ingresso no Programa.
-
-Quarta reunião:
-:   até o 48º mês após seu ingresso no Programa.
-
-Quarta reunião:
-:   até o 56º mês após seu ingresso no Programa.
+: Prazos máximos dos Comitês de Acompanhamento, em meses contados a
+partir do seu ingresso no Programa.
 
 
 ## Exame de qualificação {#sec:qualif}
