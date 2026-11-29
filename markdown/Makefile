@@ -9,7 +9,7 @@
 # Requisitos: pandoc (>= 2.11) e pdflatex (TeX Live ou MiKTeX).
 
 # Pasta publicada pelo GitHub Pages
-SAIDA   := ../docs/novo
+SAIDA   := ../docs
 BUILD   := build
 
 ANO        := $(shell date +%Y)

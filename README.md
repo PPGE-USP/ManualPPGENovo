@@ -4,9 +4,9 @@ O manual é escrito em **Markdown** e gerado em três formatos:
 
 | Saída | Arquivo | Para quê |
 |---|---|---|
-| Página web | `docs/novo/index.html` | leitura online (GitHub Pages) |
-| PDF apostila | `docs/novo/manual.pdf` | leitura e download |
-| PDF livreto | `docs/novo/manual_livreto.pdf` | imprimir frente e verso, dobrar e grampear |
+| Página web | `docs/index.html` | leitura online (GitHub Pages) |
+| PDF apostila | `docs/manual.pdf` | leitura e download |
+| PDF livreto | `docs/manual_livreto.pdf` | imprimir frente e verso, dobrar e grampear |
 
 ## Estrutura
 
@@ -92,7 +92,7 @@ make livreto    # PDF apostila + livreto
 make limpar     # apaga a pasta build/ (arquivos intermediários)
 ```
 
-Os arquivos gerados vão para `docs/novo/`. Depois, faça *commit* e
+Os arquivos gerados vão para `docs/`. Depois, faça *commit* e
 *push* para que as mudanças tenham efeito na página.
 
 ## Para sugerir alterações
@@ -109,12 +109,12 @@ Use a seção de *issues* deste repositório para fazer sugestões.
 
 A página web e os PDFs são servidos diretamente pelo GitHub Pages, a
 partir da pasta `docs/`, em
-<https://ppge-usp.github.io/ManualPPGENovo/novo/>. Não é preciso fazer
+<https://ppge-usp.github.io/ManualPPGENovo/>. Não é preciso fazer
 mais nada além de gerar os arquivos e enviá-los ao GitHub.
 
 Para atualizar a versão livreto eletrônico pelo serviço FLIPHTML5,
 crie uma conta em https://fliphtml5.com/, faça upload do livreto
-(`docs/novo/manual_livreto.pdf`) e copie o link de compartilhamento
+(`docs/manual_livreto.pdf`) e copie o link de compartilhamento
 para o item de menu do site Orientações > Manual dos Estudantes >
 Livreto digital. Para isso é preciso ser administrador do site do
 PPGE-USP.
