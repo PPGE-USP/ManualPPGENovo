@@ -176,7 +176,7 @@ BIE5781
 
 [^5]: <http://ecor.ib.usp.br/doku.php>
 
-[^6]: <https://bie5781.github.io/2026/>
+[^6]: <https://bie5781.github.io/>
 
 A disciplina **Preparação Pedagógica em Biologia (BIP5700) também é
 oferecida anualmente** e é **recomendável para alunos de doutorado
