@@ -109,7 +109,7 @@ coletivos de pessoas com direito às ações afirmativas. Para saber mais, visit
 O programa de pós-graduação em ecologia está comprometido em propiciar
 acesso e permanência a todos, todas e todes de forma democrática e
 segura. Para conhecer mais, Para saber mais, veja em nosso site a
-seção "*Inclusão e acessibilidade*".
+seção "**Inclusão e acessibilidade**".
 
 
 
