@@ -23,7 +23,7 @@ Comissão de Pós-Graduação do IBUSP:
 
 ### Dúvidas frequentes
 
-Também recomendamos que você visita a seção de ** Orientações** />
+Também recomendamos que você visita a seção de **Orientações** \>
 **Perguntas Frequentes** no site do PPGE, em especial:
 
 * [Para ingressantes](https://posecologia.ib.usp.br/2017-07-15-05-12-12/2017-07-17-19-06-38/faq-ingressantes.html)
