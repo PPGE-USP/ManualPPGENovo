@@ -119,9 +119,10 @@ seção "**Inclusão e acessibilidade**".
 
 A sua matrícula inicial é feita na secretaria da Comissão de
 Pós-Graduação do IBUSP (CPG-IB, veja instruções na página da
-internet[^1]). Pedidos oficiais, como solicitações de exames de
-qualificação, defesas e prorrogações de prazo devem ser protocolados na
-Seção de Protocolo do IB.
+internet[^1]). Pedidos oficiais, como solicitação de exame de
+qualificação e prorrogação de prazo devem ser enviados à Comissão de
+Pós-Graduação (CPG) pelo e-mail <cpg@ib.usp.br>, com cópia para
+<pos-ecologia@ib.usp.br>.
 
 [^1]: <http://pos.ib.usp.br/>
 
@@ -367,9 +368,8 @@ trabalho. Veja as recomendações da CCP em nosso site (seção *O programa*
 
 Tendo cumprido todas as atividades obrigatórias (número mínimo de
 créditos, qualificação e reuniões do comitê), você pode concluir seu
-curso. Isto é feito com o depósito de sua dissertação/tese na Secretaria
-de Pós-Graduação do Instituto de Biociências dentro do prazo máximo de
-integralização
+curso. Isto é feito com o depósito de sua dissertação/tese no [Sistema Janus da USP](https://uspdigital.usp.br/janus/), 
+dentro do prazo máximo de integralização
 
 ### Prazos
 
@@ -407,13 +407,13 @@ CPG-IB.
 
 ### Prorrogação de prazo
 
-**O prazo para depósito da dissertação/tese pode ser prorrogado em casos
-excepcionais, por período não superior a 60 dias**. Para solicitar
-prorrogação, o aluno deverá enviar à CCP um requerimento assinado e com
-parecer circunstanciado do(a) orientador(a), com ciência do coordenador
-do PPGE-USP, acompanhado de justificativa da solicitação, versão
-preliminar da dissertação ou tese e cronograma das atividades a serem
-desenvolvidas no período de prorrogação.
+**O prazo para depósito da dissertação/tese pode ser prorrogado em
+casos excepcionais, por período não superior a 60 dias**. Para
+solicitar prorrogação, o aluno deverá enviar à CCP um requerimento
+firmado pelo aluno e com parecer circunstanciado do orientador,
+dirigido à CCP, acompanhado de justificativa da solicitação, relatório
+referente ao estágio atual da Dissertação ou Tese e cronograma
+indicativo das atividades a serem desenvolvidas no período.
 
 De acordo com os critérios vigentes, a CCP entende como excepcionalidade
 as seguintes situações:
@@ -469,15 +469,6 @@ assinatura do Termo de Compromisso e informe imediatamente caso você não
 possa mais atendê-las** (por exemplo, em caso de estabelecer vínculo
 empregatício ou ter recebido outra bolsa).
 
-Além das normas de cada agência, o PPGE-USP tem a norma interna de que
-**a bolsa institucional de mestrado só pode ser usufruída até o 24° mês,
-a contar da matrícula. Para o doutorado, a bolsa só pode ser usufruída
-até o 48° mês de curso.** Vencidos esses prazos, a bolsa é transferida
-para a próxima pessoa da lista de espera, mesmo que o(a) antigo(a)
-bolsista ainda não tenha concluído sua pós-graduação. Com isso, busca-se
-estimular a conclusão da pós-graduação dentro dos prazos e permitir que
-mais estudantes tenham acesso às bolsas.
-
 As normas para nossa cota institucional, bem como a disponibilidade de
 bolsas e a lista de espera estão no site do PPGE-USP, na seção
 *Recursos* \> *Bolsas*.
@@ -492,9 +483,23 @@ seus/suas alunos(as) e orientadores(as) pleiteiem diretamente bolsas em
 órgãos de fomento, pois isto alivia a demanda pelas bolsas
 institucionais e é um indicador da qualidade de seus quadros.
 
-## Auxílio financeiro
+## Auxílios para permanência
 
-### Verba PROEX
+Pró-Reitoria de Inclusão e Pertencimento da USP oferece diversas
+modalidades de auxílios à permanência para estudantes:
+
+* O programa de Apoio à Permanência e Formação Estudantil (PAPFE) tem
+  editais para auxílios financeiros e bolsas:
+  <https://prip.usp.br/apoio-estudantil/papfe/>
+  
+* O Programa Unificado de Bolsas (PUB) tem editais para bolsas de
+  apoio a atividades de ensino, pesquisa e extensão:
+  <https://prip.usp.br/apoio-estudantil/pub/>
+  
+* Moradias estudantis: <https://prip.usp.br/apoio-estudantil/moradia-estudantil/>
+
+
+## Verba PROEX
 
 O PPGE-USP recebe da CAPES todos os anos verba do Programa de Excelência
 Acadêmica (PROEX [^12]), para apoio de suas atividades. **O plano de
@@ -505,7 +510,7 @@ nossa página na internet** (seção *Recursos* \> *Verba PROEX* \>
 [^12]: <https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/proex>
 
 Do total de verba PROEX disponível, a CCP reserva parte para pagamento
-de gastos administrativos do Programa. O restante, que é a maior parte,
+de gastos manutenção e eventos do Programa. O restante, que é a maior parte,
 é destinado ao auxílio às atividades diretamente relacionadas ao
 trabalho de tese ou dissertação de cada aluna(o), como relacionamos a
 seguir.
@@ -517,7 +522,6 @@ como:
 
 -   Aquisição de material de consumo para sua pesquisa;
 -   Despesas com trabalho de campo e coleta de dados;
--   Visita a coleções e especialistas;
 -   Participação em congressos, cursos ou estágios fora da instituição
     (seja no Brasil ou no exterior).
 
@@ -540,11 +544,13 @@ endereço de email <proex.eco@gmail.com>.
 
 ### Auxílio à publicação
 
-O PPGE-USP reserva parte da verba PROEX para pagamento de taxa de
-publicação e revisão de inglês de manuscritos de seus alunos,
-professores e egressos recentes. A verba é distribuída por meio de
-editais periódicos. Consulte a página do programa, seção *Recursos* \>
-*Verba PROEX* \> *Auxílio a Publicações*.
+A CAPES mantém convênios para pagamento de taxas de publicação de
+artigos, para estudantes, professores e egressos de programas de
+pós-graduação [^taxas]. Por isso, **o PPGE-USP não financia mais com
+sua verba PROEX o pagamento de qualquer taxa [ara publicação de
+artigos.
+
+[^taxas]: Mais informações em <https://www-periodicos-capes-gov-br.ez67.periodicos.capes.gov.br/index.php/ajuda/perguntas-frequentes.html>, no item *Taxas de Processamento de Artigo no âmbito do PADICT*.
 
 # Oportunidades {#sec:oport}
 
@@ -560,18 +566,24 @@ atento(a), pois novas oportunidades surgem constantemente).
 
 [^16]: <http://www.prpg.usp.br>
 
--   Programa de Internacionalização (PRInt), financiado pela CAPES[^17],
-    que inclui bolsas para estágios no exterior e para visitas de curta
-    duração.
+-   Programa de redes interinstitucionais e
+    internacionalização CAPES-Global.edu[^capesglobal], no qual a USP
+    coordena a Rede Integral Brasil[^17]
 -   Bolsas Sanduíche no Exterior, financiadas pelo CNPq[^18].
 -   Bolsa Estágio de Pesquisa no Exterior (BEPE), possível para
     bolsistas FAPESP[^19].
+-   Editais da Agência USP de Internacionalização [^aucani] 	
 
-[^17]: <https://sites.usp.br/print>
+[^capesglobal]: <https://capesglobal.capes.gov.br> 
+
+[^17]: <https://prpg.usp.br/en/internacionalizacao/capes-global-rede-integra/>
 
 [^18]: <http://cnpq.br/bolsas-no-exterior1>
 
 [^19]: <http://www.fapesp.br/bolsas/bepe/>
+
+[^aucani]: <https://internationaloffice.usp.br/new/editais/>
+
 
 ## Programa de Aperfeiçoamento de Ensino {#subsec:pae}
 
@@ -638,8 +650,8 @@ reuniões solicite cadastro através do seguinte link:
 
 A EcoEscola é um curso de extensão anual gratuito realizado na
 Universidade de São Paulo e organizado pelo corpo discente e
-pesquisadores de Pós-doutorado do Programa, sob a supervisão da Profª.
-Daniela Scarpa. O curso busca:
+pesquisadores de Pós-doutorado do Programa, sob a supervisão de
+professor(a) vinculado(a) ao PPGE. O curso busca:
 
 -   Fornecer ferramentas teóricas e práticas em concepção e execução de
     projetos de pesquisa em ecologia para graduandos, recém-graduados e
@@ -999,7 +1011,7 @@ pesquisa como objetos ou situações de estudo, mas não são uma questão em si
 
 Quando você se fizer esta pergunta ou respondê-la para outras pessoas,
 você deve ser capaz de expor claramente e em poucas palavras uma **questão
-científica** a respeito desses objetos ou situaões, e qual a relevância dessa
+científica** a respeito desses objetos ou situações, e qual a relevância dessa
 questão para o seu campo de conhecimento.
 
 ### Use bem a estatística
@@ -1146,9 +1158,19 @@ do CEPEUSP[^30].
 
 No campus Butantã da Universidade de São Paulo, há quatro restaurantes
 universitários: Central, da Física, da Prefeitura e da Química. São
-servidas três refeições: café da manhã (somente no restaurante Central),
-almoço e jantar. Para acessar os restaurantes, carregue seu cartão USP
-em guichê localizado em frente ao restaurante Central ou através do
-aplicativo Cardápio USP (<http://www.app.usp.br/?page_id=70>). Para mais
-informações sobre horários e cardápios, acesse:
-<https://www.usp.br/coseas/COSEASHP/COSEAS2010_restaurantes.html>.
+servidas três refeições: café da manhã, almoço e jantar, de segunda a sábado. Para mais
+informações acesse: <https://prip.usp.br/servicos/alimentacao/>.
+
+## Transporte
+
+A USP oferece serviços e subsídios para transporte público até e
+dentro de seus *campi*. Veja
+<https://prip.usp.br/servicos/transporte/>.
+
+## Outros serviços
+
+A Pró-Reitoria de Inclusão e Pertencimento da Universidade de São
+Paulo oferece também serviços de creches e pré-escolas, assistentes
+sociais, orientações voltadas ao cuidado com a saúde mental e
+acolhimento de pessoas que passaram por situações de assédio. Consulte
+<https://prip.usp.br/servicos/>.
