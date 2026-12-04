@@ -169,7 +169,8 @@ BIE5782
     condensada, três semanas no primeiro ou segundo semestre.
 
 BIE5781
-:   Introdução à modelagem estatística na pesquisa em biologia[^6] (oferecida nos anos pares)
+:   Introdução à modelagem estatística na pesquisa em biologia[^6],
+    semi-condensada, dois meses, oferecida nos anos pares.
 
 [^3]: <http://labtrop.ib.usp.br/doku.php?id=cursos:planeco/>
 
@@ -179,14 +180,14 @@ BIE5781
 
 [^6]: <https://bie5781.github.io/>
 
-A disciplina **Preparação Pedagógica em Biologia (BIP5700) também é
-oferecida anualmente** e é **recomendável para alunos de doutorado
-bolsistas CAPES**. Se você usufruiu de bolsa de doutorado CAPES em algum
-momento de seu doutorado, deverá realizar estágio de docência que inclui
-cursar esta disciplina, ou disciplinas equivalentes oferecidas por
-outros Programas de Pós-Graduação da USP ou um dos vários ciclos de
-seminários que são oferecidos em outros institutos da USP (ver item
-sobre o [PAE](#subsec:pae){.pag}).
+A disciplina **Preparação Pedagógica par o Ensino em Biologia
+(BIO5741) também é oferecida regularmente no IB-USP**. Cursar essa
+disciplina ou equivalentes de outras unidades é necessárias para
+participar do Programa de Estágio Docente da USP (PAE).  A
+participação no PAE é obrigatória se você usufruiu de bolsa de
+doutorado CAPES em algum momento de seu doutorado, e opcional para
+demais estudantes de mestrado e doutorado (ver item sobre o
+[PAE](#subsec:pae){.pag}).
 
 As demais disciplinas do PPGE-USP são oferecidas a cada dois ou três
 anos. Graças à diversidade de áreas de pesquisas de nossos professores,
